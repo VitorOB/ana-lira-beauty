@@ -284,7 +284,7 @@ export const site = {
   /* --------------------------------------------------------------- RODAPÉ */
   footer: {
     description: `Maquiagem e penteado para noivas, madrinhas e debutantes em ${REGION}.`,
-    credit: { label: 'Site desenvolvido por', handle: '@vitorotavio.web', url: 'https://instagram.com/vitorotavio.web' },
+    credit: { label: 'Site desenvolvido por', handle: 'Vitor Otávio', url: 'https://portfolio.vitorotavio.workers.dev' },
   },
 
   /* ----------------------------------------------- FORMULÁRIO / WHATSAPP */
