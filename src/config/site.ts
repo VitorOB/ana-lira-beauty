@@ -17,8 +17,8 @@ const INITIALS = 'AL' // usado no ícone da aba do navegador
 const CITY = 'São Paulo'
 const STATE = 'SP'
 const REGION = `${CITY} e região`
-const WHATSAPP = '5511999999999' // DDI + DDD + número, só números
-const WHATSAPP_DISPLAY = '(11) 99999-9999'
+const WHATSAPP = '5531993628211' // DDI + DDD + número, só números
+const WHATSAPP_DISPLAY = '(31) 99362-8211'
 /**
  * Usuário do Instagram, sem o @. Vazio = o rodapé mostra "Instagram · demonstrativo" sem link.
  * Em site de demonstração, deixe vazio: qualquer @ inventado pode ser a conta de alguém real.
